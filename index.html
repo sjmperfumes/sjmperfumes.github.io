@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SJM Perfumes · Pide por WhatsApp</title>
+<meta name="description" content="Perfumes 100% originales en Medellín. Árabes, diseñador y nicho. Pide por WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Montserrat:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#e2be7a;--g2:#f6e3b8;--bg:#0a0806;--line:#3a2e1d}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:radial-gradient(120% 50% at 50% 0%,#2a1f12 0%,var(--bg) 60%) fixed;color:#f3eadb;font-family:Montserrat,sans-serif;min-height:100vh}
+.w{max-width:760px;margin:0 auto;padding:30px 16px 60px}
+.logo{display:block;margin:0 auto 8px;width:96px;border-radius:50%;box-shadow:0 0 40px rgba(226,190,122,.25)}
+h1{font-family:Michroma,sans-serif;font-weight:400;text-align:center;letter-spacing:.18em;font-size:19px;margin:6px 0 2px;background:linear-gradient(#fff4d6,#c4964e,#ffecc4);-webkit-background-clip:text;color:transparent}
+.sub{text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:21px;color:var(--g2);margin:0 0 20px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px;border-radius:14px;border:0;font:600 14px Montserrat;letter-spacing:.08em;text-decoration:none;cursor:pointer}
+.main{background:linear-gradient(135deg,#f1d79a,#c39550);color:#1a1209;box-shadow:0 8px 30px rgba(226,190,122,.22)}
+.bar{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 80%,transparent);padding:14px 0 10px;margin-top:10px}
+input{width:100%;padding:14px 16px;border-radius:12px;border:1px solid #6b5533;background:#14100b;color:#f3eadb;font:500 15px Montserrat;outline:none}
+input:focus{border-color:var(--g)}
+.tabs{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.tab{flex:0 0 auto;padding:9px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#d9cbb2;font:500 12px Montserrat;letter-spacing:.08em;cursor:pointer}
+.tab.on{background:var(--g);color:#1a1209;border-color:var(--g)}
+.sec{margin:22px 0 4px;font:400 12px Michroma;letter-spacing:.22em;color:var(--g);text-align:center}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--g),transparent);margin:10px auto 14px;width:60%}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:600px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{display:flex;flex-direction:column;align-items:center;text-align:center;padding:14px 10px 12px;border:1px solid var(--line);border-radius:16px;background:radial-gradient(90% 60% at 50% 35%,rgba(226,190,122,.14),rgba(255,255,255,.02));text-decoration:none;color:inherit}
+.card img{height:160px;width:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 10px 14px rgba(0,0,0,.55))}
+.br{margin-top:10px;font:600 10px Montserrat;letter-spacing:.14em;color:#bfae92;text-transform:uppercase}
+.nm{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:20px;line-height:1.1;color:var(--g2);margin:4px 0 10px;min-height:44px;display:flex;align-items:center}
+.pd{margin-top:auto;width:100%;padding:10px;border-radius:10px;background:linear-gradient(135deg,#f1d79a,#c39550);color:#1a1209;font:600 12px Montserrat;letter-spacing:.1em}
+.foot{margin-top:30px;text-align:center;font-size:13px;color:#bfae92;line-height:1.7}
+#other{margin-top:10px}
+.empty{text-align:center;color:#bfae92;font-size:14px;margin:18px 0 6px}
+</style></head><body><div class="w">
+<img class="logo" src="img/logo.png" alt="SJM Perfumes">
+<h1>SJM PERFUMES</h1><p class="sub">Fragancias 100% originales</p>
+<a class="btn main" id="cat" href="#">PEDIR CATÁLOGO POR WHATSAPP</a>
+<div class="bar">
+<input id="q" placeholder="Busca tu perfume o escribe la referencia…" autocomplete="off">
+<div class="tabs" id="tabs"></div>
+</div>
+<a class="btn main" id="other" href="#" style="display:none"></a>
+<div id="groups"></div>
+<p class="foot">¿No ves el que buscas? Escríbenos, lo conseguimos.<br>Entregas en Medellín · Envíos a toda Colombia<br>WhatsApp 300 147 6552 · @sjm.perfumes</p>
+</div><script>
+const WA="573001476552",items=[{"g": "Árabe original", "b": "Al Haramain", "n": "Amber Oud Gold Edition", "i": 51816}, {"g": "Árabe original", "b": "Lattafa", "n": "Asad", "i": 72821}, {"g": "Árabe original", "b": "Lattafa", "n": "Asad Bourbon", "i": 101124}, {"g": "Árabe original", "b": "Lattafa", "n": "Khamrah", "i": 75805}, {"g": "Árabe original", "b": "Lattafa", "n": "Khamrah Qahwa", "i": 88175}, {"g": "Árabe original", "b": "Lattafa", "n": "Yara", "i": 76880}, {"g": "Árabe original", "b": "Lattafa", "n": "Yara Moi", "i": 80722}, {"g": "Árabe original", "b": "Lattafa", "n": "Yara Candy", "i": 95752}, {"g": "Árabe original", "b": "Lattafa", "n": "Fakhar Rose", "i": 70466}, {"g": "Árabe original", "b": "Lattafa", "n": "Haya", "i": 85031}, {"g": "Árabe original", "b": "Lattafa", "n": "Qaed Al Fursan", "i": 67996}, {"g": "Árabe original", "b": "Lattafa", "n": "Badee Al Oud Honor & Glory", "i": 84302}, {"g": "Árabe original", "b": "Afnan", "n": "9 PM", "i": 65414}, {"g": "Árabe original", "b": "Afnan", "n": "9 PM Rebel", "i": 99238}, {"g": "Árabe original", "b": "Afnan", "n": "Supremacy Collector's Edition", "i": 98689}, {"g": "Árabe original", "b": "Afnan", "n": "Turathi Blue", "i": 70839}, {"g": "Árabe original", "b": "Rasasi", "n": "Hawas", "i": 46890}, {"g": "Árabe original", "b": "Rasasi", "n": "Hawas Fire", "i": 101665}, {"g": "Árabe original", "b": "Rasasi", "n": "Hawas Ice", "i": 89050}, {"g": "Árabe original", "b": "Armaf", "n": "Club de Nuit Intense Man", "i": 34696}, {"g": "Árabe original", "b": "Armaf", "n": "Club de Nuit Iconic", "i": 78475}, {"g": "Árabe original", "b": "Armaf", "n": "Club de Nuit Untold", "i": 78476}, {"g": "Árabe original", "b": "Armaf", "n": "Odyssey Mandarin Sky", "i": 83132}, {"g": "Árabe original", "b": "Armaf", "n": "Odyssey Bahamas", "i": 115127}, {"g": "Árabe original", "b": "Bharara", "n": "King", "i": 74184}, {"g": "Árabe original", "b": "Dumont", "n": "Nitro Red", "i": 73023}, {"g": "Árabe original", "b": "French Avenue", "n": "Liquid Brun", "i": 94713}, {"g": "Diseñador", "b": "Dior", "n": "Sauvage EDP", "i": 48100}, {"g": "Diseñador", "b": "Chanel", "n": "Bleu de Chanel EDP", "i": 25967}, {"g": "Diseñador", "b": "Jean Paul Gaultier", "n": "Le Male Elixir", "i": 81642}, {"g": "Diseñador", "b": "Jean Paul Gaultier", "n": "Le Male Le Parfum", "i": 61856}, {"g": "Diseñador", "b": "Jean Paul Gaultier", "n": "Scandal Pour Homme", "i": 68074}, {"g": "Diseñador", "b": "Paco Rabanne", "n": "1 Million", "i": 3747}, {"g": "Diseñador", "b": "Paco Rabanne", "n": "Invictus", "i": 18471}, {"g": "Diseñador", "b": "Paco Rabanne", "n": "Phantom", "i": 68226}, {"g": "Diseñador", "b": "Versace", "n": "Eros", "i": 16657}, {"g": "Diseñador", "b": "Versace", "n": "Eros Flame", "i": 52180}, {"g": "Diseñador", "b": "Versace", "n": "Dylan Blue", "i": 40031}, {"g": "Diseñador", "b": "Giorgio Armani", "n": "Stronger With You Intensely", "i": 52802}, {"g": "Diseñador", "b": "Giorgio Armani", "n": "Acqua di Giò Parfum", "i": 81508}, {"g": "Diseñador", "b": "Valentino", "n": "Born in Roma Intense Uomo", "i": 78740}, {"g": "Diseñador", "b": "Carolina Herrera", "n": "212 VIP Men", "i": 12865}, {"g": "Diseñador", "b": "Carolina Herrera", "n": "212 VIP Black", "i": 46093}, {"g": "Diseñador", "b": "Carolina Herrera", "n": "Bad Boy", "i": 55449}, {"g": "Diseñador", "b": "Carolina Herrera", "n": "Good Girl", "i": 39681}, {"g": "Diseñador", "b": "Carolina Herrera", "n": "212 VIP Rosé", "i": 22857}, {"g": "Diseñador", "b": "Lancôme", "n": "La Vie Est Belle", "i": 14982}, {"g": "Diseñador", "b": "Ariana Grande", "n": "Cloud", "i": 50384}, {"g": "Diseñador", "b": "Moschino", "n": "Toy 2 Bubble Gum", "i": 66098}, {"g": "Diseñador", "b": "Yves Saint Laurent", "n": "Libre EDP", "i": 56077}, {"g": "Diseñador", "b": "Azzaro", "n": "The Most Wanted Parfum", "i": 73664}, {"g": "Nicho", "b": "Creed", "n": "Aventus", "i": 9828}, {"g": "Nicho", "b": "Parfums de Marly", "n": "Layton", "i": 39314}, {"g": "Nicho", "b": "Parfums de Marly", "n": "Delina", "i": 43871}, {"g": "Nicho", "b": "Maison Francis Kurkdjian", "n": "Baccarat Rouge 540", "i": 33519}, {"g": "Nicho", "b": "Xerjoff", "n": "Erba Pura", "i": 55157}, {"g": "Nicho", "b": "Mancera", "n": "Red Tobacco", "i": 46663}, {"g": "Nicho", "b": "Mancera", "n": "Cedrat Boisé", "i": 15211}, {"g": "Nicho", "b": "Mancera", "n": "Instant Crush", "i": 54885}],G=["Árabe original","Diseñador","Nicho"];
+const link=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const want=n=>"Hola SJM, me interesa el perfume "+n+". ¿Precio y disponibilidad?";
+document.getElementById("cat").href=link("Hola SJM, quiero ver el catálogo de perfumes");
+const grp=document.getElementById("groups"),q=document.getElementById("q"),o=document.getElementById("other"),tabs=document.getElementById("tabs");
+let cur="Todos";
+["Todos",...G].forEach(t=>{const b=document.createElement("button");b.className="tab"+(t==cur?" on":"");b.textContent=t.toUpperCase();b.onclick=()=>{cur=t;[...tabs.children].forEach(x=>x.classList.toggle("on",x==b));render()};tabs.appendChild(b)});
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+function render(){const s=norm(q.value.trim());let html="",hits=0;
+ for(const g of G){if(cur!="Todos"&&cur!=g)continue;const L=items.filter(i=>i.g==g&&norm(i.b+" "+i.n).includes(s));if(!L.length)continue;hits+=L.length;
+  html+='<div class="sec">'+g.toUpperCase()+'</div><div class="rule"></div><div class="grid">'+L.map(i=>'<a class="card" href="'+link(want(i.b+" "+i.n))+'"><img loading="lazy" src="img/'+i.i+'.webp" alt="'+i.b+' '+i.n+'"><div class="br">'+i.b+'</div><div class="nm">'+i.n+'</div><div class="pd">PEDIR</div></a>').join("")+'</div>';}
+ if(s&&!hits)html='<p class="empty">No está en la lista, pero te lo podemos conseguir.</p>';
+ grp.innerHTML=html;
+ if(s){o.style.display="flex";o.textContent="PEDIR “"+q.value.trim()+"” POR WHATSAPP";o.href=link(want(q.value.trim()));}else o.style.display="none";}
+q.addEventListener("input",render);render();
+</script></body></html>
